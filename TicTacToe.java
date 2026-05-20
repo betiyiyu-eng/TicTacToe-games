@@ -106,7 +106,7 @@ public class TicTacToe extends JFrame implements ActionListener {
             buttons[i].setEnabled(false);
         }
     }
-    public void resetGame() {
+   public void resetGame() {
         for (int i = 0; i < 9; i++) {
             buttons[i].setText("");
             buttons[i].setEnabled(true);
@@ -119,4 +119,4 @@ public class TicTacToe extends JFrame implements ActionListener {
     public static void main(String[] args) {
         new TicTacToe();
     }
-}
+} 
